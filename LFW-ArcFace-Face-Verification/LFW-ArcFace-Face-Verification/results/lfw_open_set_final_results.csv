@@ -1,0 +1,2 @@
+threshold,known_probes,unknown_test_probes,rank1_identification_accuracy,known_acceptance_rate,DIR,FPIR,unknown_rejection_rate,correct_identifications,wrong_identity_accepts,false_rejects,unknown_false_accepts
+0.560949206352234,2428,1596,0.9419275123558485,0.8488467874794069,0.8406095551894563,0.007518796992481203,0.9924812030075187,2041,20,367,12

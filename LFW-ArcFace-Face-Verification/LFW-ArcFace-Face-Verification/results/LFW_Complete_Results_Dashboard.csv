@@ -1,0 +1,24 @@
+Experiment,Metric,Result,Unit
+Verification,Accuracy,96.83,%
+Verification,Precision,98.82,%
+Verification,Recall / TAR,94.8,%
+Verification,F1-score,96.77,%
+Verification,ROC-AUC,97.89,%
+Verification,TAR at FAR <= 1%,94.77,%
+Verification,Out-of-fold FAR,1.13,%
+Alignment,Aligned accuracy,96.83,%
+Alignment,Unaligned accuracy,96.75,%
+Open-set,Rank-1 accuracy,94.19,%
+Open-set,DIR,84.06,%
+Open-set,Unknown FPIR,0.75,%
+Open-set,Known acceptance rate,84.88,%
+Detection,Haar coverage,99.23,%
+Detection,InsightFace coverage,100.0,%
+Detection,Haar FPS,46.27,FPS
+Detection,InsightFace FPS,4.49,FPS
+Attributes,Eyeglasses - both present,96.71,%
+Attributes,Eyeglasses - both absent,96.38,%
+Attributes,Hat - both present,98.64,%
+Attributes,Hat - both absent,96.33,%
+Attributes,Harsh lighting - both present,97.81,%
+Attributes,Harsh lighting - both absent,95.9,%

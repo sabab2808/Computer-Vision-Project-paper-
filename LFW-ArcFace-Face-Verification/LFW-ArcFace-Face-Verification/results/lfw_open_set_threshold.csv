@@ -1,0 +1,2 @@
+target_fpir,validation_samples,maximum_allowed_false_accepts,threshold,validation_false_accepts,validation_fpir
+0.01,1594,15,0.560949206352234,15,0.009410288582183186

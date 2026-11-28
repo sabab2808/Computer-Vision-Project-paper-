@@ -1,0 +1,8 @@
+{
+    "model": "InsightFace buffalo_l ArcFace",
+    "embedding_dimension": 512,
+    "alignment": "Five-point face alignment",
+    "similarity_metric": "Cosine similarity",
+    "decision_threshold": 0.1424218863248825,
+    "threshold_source": "Median of 10 fold-specific cross-validation thresholds"
+}
